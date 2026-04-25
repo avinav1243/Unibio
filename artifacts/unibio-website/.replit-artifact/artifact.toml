@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "195 UniBio Website"
+version = "1.0.0"
+id = "artifacts/unibio-website"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23084
+
+[services.development]
+run = "pnpm --filter @workspace/unibio-website run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/unibio-website", "run", "build" ]
+publicDir = "artifacts/unibio-website/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23084"
+BASE_PATH = "/"

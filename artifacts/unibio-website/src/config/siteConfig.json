@@ -1,0 +1,450 @@
+{
+  "navbar": {
+    "logoUrl": "https://framerusercontent.com/images/Nk4OCb7AUL6ZIHI8KtcOloK1s20.png?scale-down-to=512",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "Research & Education", "href": "/research" },
+      { "label": "Services", "href": "/services" },
+      { 
+        "label": "Register", 
+        "dropdown": true,
+        "sublinks": [
+          { "label": "Register Network", "href": "/register-network" },
+          { "label": "Register BioBank", "href": "/register-biobank" }
+        ]
+      },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Contact Us", "href": "/contact" }
+    ]
+  },
+  "hero": {
+    "headlineNumber": "195",
+    "brandName": "UniBio",
+    "subtitle": "Precision Medicine Research Solutions Integrating Artificial Intelligence Driven Bio-resources and Biological Information for Unmet Healthcare Needs",
+    "logoGraphicUrl": "https://framerusercontent.com/images/eXXK19fQ6bHbuhrMICpodr5TbX4.png",
+    "sectionTabs": [
+      { "label": "Precision Medicine", "id": "precision-medicine" },
+      { "label": "Research & Education", "id": "research-education" },
+      { "label": "Quality Assurance", "id": "quality-assurance" },
+      { "label": "Services", "id": "services" },
+      { "label": "Products", "id": "products" }
+    ]
+  },
+  "biobank": {
+    "sectionTitle": "Transforming BioBank with AI",
+    "description": "At 195UniBio, we specialize in integrating high-quality, ethically sourced biospecimens coupled with cutting-edge precision medicine research in cancer, liver diseases, infectious diseases, and rare diseases. Our mission is to advance precision medicine by offering tailored solutions including biospecimens and analytics that meet the unique needs of each project.",
+    "features": [
+      { "title": "AI-Driven Biobank", "description": "Our bioresources and research networks are committed to state-of-the-art biomedical research data generation to drive groundbreaking research and innovation which is driven by systematic collection, storage, and management of clinical specimens.", "link": "/", "exploreLabel": "Explore feature →" },
+      { "title": "Tailored Project Solutions", "description": "AI enhances decision-making by providing faster, more accurate insights for researchers and healthcare professionals, especially in resource-limited environments.", "link": "/", "exploreLabel": "Explore feature →" },
+      { "title": "Specimen Collections", "description": "Cancer | Liver Diseases | Infectious Diseases | Rare Diseases", "link": "/", "exploreLabel": "Explore feature →" },
+      { "title": "Commitment to Quality and Compliance", "description": "AI fosters a global, interconnected research ecosystem, driving collaboration and accelerating global health innovation.", "link": "/", "exploreLabel": "Explore feature →" }
+    ]
+  },
+  "education": {
+    "sectionTitle": "Research & Education",
+    "description": "We believe that investing in education and training is the key to sustainable healthcare and research development. By empowering professionals in underserved regions, we contribute to long-term improvements in global health outcomes.",
+    "cards": [
+      { "image": "https://framerusercontent.com/images/AYpE5KpUHWqdYdqqromRcccZZE.png", "label": "Research, Training & Collaboration", "link": "/research" },
+      { "image": "https://framerusercontent.com/images/xQ4wv2vlaB3SkzVDoijngXuw.png", "label": "Precision Medicine Biobank", "link": "/research" },
+      { "image": "https://framerusercontent.com/images/eTWGa7TSiILbeHE0XZcotTu7c.png", "label": "Decision-Making AI", "link": "/research" },
+      { "image": "https://framerusercontent.com/images/sUwZOnje2pmYARiQVAzEOrnSiM.png", "label": "Ethical Data Practices", "link": "/research" },
+      { "image": "https://framerusercontent.com/images/U5jhMPgaINAbHl0SJpgMLIwsbA.png", "label": "Collaborative Research", "link": "/research" },
+      { "image": "https://framerusercontent.com/images/U5jhMPgaINAbHl0SJpgMLIwsbA.png", "label": "Compliance", "link": "/research" }
+    ]
+  },
+  "qualityAssurance": {
+    "sectionTitle": "Quality Assurance and Quality Control",
+    "description": "We uphold the highest standards of quality in all our processes to ensure that every biobank aided multi-omics study delivers accurate, reliable, and impactful results. Our comprehensive Quality Assurance and Quality Control (QA/QC) practices are designed to maintain consistency and excellence.",
+    "backgroundImage": "https://framerusercontent.com/images/5BG4nJYNihaPoTDX0QLjBCW5e0.webp",
+    "subsections": [
+      {
+        "heading": "Standardized Procedures for Precision Medicine Research",
+        "image": "https://framerusercontent.com/images/5BG4nJYNihaPoTDX0QLjBCW5e0.webp",
+        "text": "To achieve consistent, high-quality data and research outcomes, we follow standardized procedures aligned with US CAP (College of American Pathologists) certification guidelines and industry norms. This ensures that all biobanks operate at the same high standard, enabling comparable and reliable results across studies using multi-omics platforms. Consistent Protocols: We implement strict protocols based on US CAP guidelines to maintain uniformity in sample handling, data collection, and analysis processes. Reliable Biomarker Discovery: By adhering to these standards, we ensure that biomarkers identified through our research are reproducible, robust, and suitable for use in drug development, particularly for in unmet healthcare areas."
+      },
+      {
+        "heading": "Accreditation and Certification",
+        "image": "https://framerusercontent.com/images/5BG4nJYNihaPoTDX0QLjBCW5e0.webp",
+        "text": "Our facilities maintain full accreditation and certification to meet the highest international standards for biobank and precision medicine research. We hold US CAP (College of American Pathologists) certification, ensuring rigorous oversight of sample integrity, data management, and laboratory processes across all partner institutions."
+      },
+      {
+        "heading": "Regular Audits and Monitoring",
+        "image": "https://framerusercontent.com/images/5BG4nJYNihaPoTDX0QLjBCW5e0.webp",
+        "text": "We conduct regular internal and external audits to ensure ongoing compliance with quality standards and identify opportunities for continuous improvement. Our monitoring protocols include periodic review of all biospecimen workflows, data pipelines, and research outputs to maintain the highest level of scientific integrity."
+      }
+    ]
+  },
+  "services": {
+    "sectionTitle": "Services",
+    "description": "We have over three decades of extensive experience in a well-funded environment of cutting edge precision medicine research in the context of prostate cancer. Including:",
+    "items": [
+      { "title": "Preclinical and Clinical Services", "description": "We provide world class consultations and collaborations to provide comprehensive preclinical and clinical research services, ensuring the highest quality of precision medicine research." },
+      { "title": "Consulting Services", "description": "Our consulting services are designed to help organizations navigate the complexities of research, development, and market access, especially in regions where healthcare access is limited." },
+      { "title": "NGS Clinical Assays | Rapid Point-of-Care | Antigen-Based Rapid Test Kits | Instruments | NGS Library Prep", "description": "Our solutions (through partnership) in molecular diagnostics and laboratory services are designed to address urgent health care needs in urgent clinically unmet areas." },
+      { "title": "Intellectual Property Services | Technology Transfer", "description": "In partnership, we offer end-to-end services to protect innovations that will benefit much needed unmet healthcare needs." },
+      { "title": "Intellectual Property Services | Technology Transfer", "description": "In partnership, we offer end-to-end services to protect innovations that will benefit much needed unmet healthcare needs." }
+    ]
+  },
+  "products": {
+    "sectionTitle": "Products",
+    "description": "We bridge (through partnership) precision medicine research gaps by providing affordable and accessible tools that improve health outcomes in low resources setting. Our solutions strive to support diagnostic accuracy, personalized treatments, and the establishment of world-class research and healthcare facilities.",
+    "categories": [
+      {
+        "title": "State-of-the-Art Laboratory & Facility Design",
+        "items": [
+          "Comprehensive Design: Custom laboratory setups optimized for efficiency.",
+          "Affordable & Scalable: Labs that grow with community needs.",
+          "Training & Support: Ensuring sustainability and local expertise."
+        ]
+      },
+      {
+        "title": "Instruments",
+        "items": [
+          "Affordable Diagnostic Tools: High-quality, cost-effective instruments for accurate diagnostics.",
+          "Portable & Durable: Designed for use in remote or underdeveloped areas."
+        ]
+      },
+      {
+        "title": "NGS Clinical Assay",
+        "items": [
+          "Accurate & Affordable: High-quality genomic insights for genetic, infectious diseases, and cancer detection.",
+          "Remote Access: Enabling clinical-grade sequencing in low-resource regions."
+        ]
+      },
+      {
+        "title": "Rapid Point-of-Care",
+        "items": [
+          "Quick Results: Immediate testing and diagnosis for faster interventions.",
+          "User-Friendly: Simple devices that require minimal training."
+        ]
+      },
+      {
+        "title": "Omics Technology Platforms",
+        "items": [
+          "NextGen Sequencing for Genomics and Transcriptomics",
+          "Proteomics",
+          "Metabolomics"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "logoUrl": "https://framerusercontent.com/images/7tfbvFBMVHg5TdQ5laExfNn7YI.png",
+    "companyLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Quality Assurance", "href": "/quality" },
+      { "label": "Services", "href": "/services" }
+    ],
+    "otherLinks": [
+      { "label": "Products", "href": "/products" },
+      { "label": "Register Network", "href": "/register-network" },
+      { "label": "Register BioBank", "href": "/register-biobank" },
+      { "label": "Contact Us", "href": "/contact" }
+    ]
+  },
+  "researchPage": {
+    "heroTitle": "Research & Education",
+    "missionHeadline": "AI and Omics Integrated Precision Medicine Solutions for Unmet Healthcare Needs",
+    "missionDescription": "Our precision medicine research focus provides comprehensive consulting and collaborative solutions by leveraging artificial intelligence (AI) to integrate bioresources, biological Information, regulatory compliance and education.",
+    "cards": [
+      {
+        "image": "https://framerusercontent.com/images/AYpE5KpUHWqdYdqqromRcccZZE.png",
+        "label": "Research, Training & Collaboration",
+        "slug": "enhance-research-capabilities"
+      },
+      {
+        "image": "https://framerusercontent.com/images/xQ4wv2vlaB3SkzVDoijngXuw.png",
+        "label": "Precision Medicine Biobank",
+        "slug": "capacity-building"
+      },
+      {
+        "image": "https://framerusercontent.com/images/eTWGa7TSiILbeHE0XZcotTu7c.png",
+        "label": "Decision-Making AI",
+        "slug": "optimizing-resources"
+      },
+      {
+        "image": "https://framerusercontent.com/images/sUwZOnje2pmYARiQVAzEOrnSiM.png",
+        "label": "Ethical Data Practices",
+        "slug": "collaboration-and-compliance"
+      },
+      {
+        "image": "https://framerusercontent.com/images/U5jhMPgaINAbHl0SJpgMLIwsbA.png",
+        "label": "Collaborative Research",
+        "slug": "workshops-and-seminars"
+      },
+      {
+        "image": "https://framerusercontent.com/images/U5jhMPgaINAbHl0SJpgMLIwsbA.png",
+        "label": "Compliance",
+        "slug": "compliance"
+      }
+    ]
+  },
+  "researchSubPages": [
+    {
+      "slug": "enhance-research-capabilities",
+      "tag": "General",
+      "title": "Research, Training & Collaboration",
+      "image": "https://framerusercontent.com/images/AYpE5KpUHWqdYdqqromRcccZZE.png",
+      "intro": "",
+      "bullets": [
+        { "term": "Advance Research Excellence", "detail": "Delivering world-class education and building research infrastructure to elevate scientific standards in underserved regions." },
+        { "term": "Build Local Capacity", "detail": "Developing skilled local talent and leadership to drive sustainable healthcare and tackle region-specific challenges." },
+        { "term": "Maximize Resources", "detail": "Training professionals in cost-effective, high-impact strategies to improve outcomes in low-resource settings." },
+        { "term": "Foster Collaboration & Compliance", "detail": "Connecting researchers, clinicians, and institutions to promote knowledge exchange and ensure ethical, regulatory-aligned research." },
+        { "term": "Workshops & Seminars", "detail": "Offering cutting-edge sessions on healthcare innovation, research techniques, and best practices for real-world impact." },
+        { "term": "Courses & Certifications", "detail": "Providing targeted training in diagnostics, genomics, and medical research — complete with industry-recognized certifications." },
+        { "term": "Hands-On Training", "detail": "Equipping healthcare professionals with practical skills through immersive, real-world clinical and lab-based experiences." }
+      ]
+    },
+    {
+      "slug": "capacity-building",
+      "tag": "General",
+      "title": "Precision Medicine Biobank",
+      "image": "https://framerusercontent.com/images/xQ4wv2vlaB3SkzVDoijngXuw.png",
+      "intro": "Our AI-driven integrated precision medicine research solutions prioritize unmet clinical needs that will greatly benefit from personalized treatments. Improved Access: Empower communities to contribute their health data, and biospecimens that accurately represent the population composition for broader and faster benefits of the research initiatives.",
+      "bullets": [
+        { "term": "Identify Gaps for Precision Medicine Research", "detail": "AI uncovers critical gaps for much needed precision medicine focus area enabling targeted research solutions." },
+        { "term": "Personalized Treatments", "detail": "AI insights lead to tailored treatments, improving health outcomes for debilitating diseases such as cancer." }
+      ]
+    },
+    {
+      "slug": "optimizing-resources",
+      "tag": "General",
+      "title": "Decision-Making AI",
+      "image": "https://framerusercontent.com/images/eTWGa7TSiILbeHE0XZcotTu7c.png",
+      "intro": "AI enhances decision-making by providing faster, more accurate insights for researchers and healthcare professionals, especially in resource-limited environments.",
+      "bullets": [
+        { "term": "Faster Insights", "detail": "Quickly analyze complex multi-omics driven precision medicine research data for faster, more informed decisions." },
+        { "term": "Predictive Modeling", "detail": "Predict disease trends and treatment responses with greater accuracy." },
+        { "term": "Optimized Strategies", "detail": "AI helps create efficient healthcare strategies, improving outcomes across all settings." }
+      ]
+    },
+    {
+      "slug": "collaboration-and-compliance",
+      "tag": "General",
+      "title": "Ethical Data Practices",
+      "image": "https://framerusercontent.com/images/sUwZOnje2pmYARiQVAzEOrnSiM.png",
+      "intro": "We prioritize ethical, data practices to ensure fairness, privacy, and equity in AI-powered integrated precision medicine solutions.",
+      "bullets": [
+        { "term": "Data Privacy", "detail": "Protect sensitive information with strict compliance to privacy standards." },
+        { "term": "Inclusive Representation", "detail": "Ensure diverse populations are represented in research, leading to equitable health solutions." },
+        { "term": "Fair Access", "detail": "Advocate for fair data access so all communities can benefit from precision medicine driven healthcare advancements." }
+      ]
+    },
+    {
+      "slug": "workshops-and-seminars",
+      "tag": "General",
+      "title": "Collaborative Research",
+      "image": "https://framerusercontent.com/images/U5jhMPgaINAbHl0SJpgMLIwsbA.png",
+      "intro": "AI fosters a global, interconnected precision medicine research ecosystem, driving collaboration and accelerating global health innovation.",
+      "bullets": [
+        { "term": "Global Collaboration", "detail": "Facilitate seamless data sharing across researchers, institutions, and healthcare providers worldwide." },
+        { "term": "Collective Progress", "detail": "Pool resources, insights, and expertise to tackle complex health challenges." },
+        { "term": "Cross-Disciplinary Partnerships", "detail": "Promote collaboration among biologists, clinicians, and data scientists to ensure impactful, inclusive research outcomes." }
+      ]
+    },
+    {
+      "slug": "compliance",
+      "tag": "General",
+      "title": "Compliance",
+      "image": "https://framerusercontent.com/images/U5jhMPgaINAbHl0SJpgMLIwsbA.png",
+      "intro": "Advancing Ethical and Inclusive and Compliant Health Research",
+      "bullets": [
+        { "term": "Data Privacy", "detail": "Safeguarding sensitive information through strict adherence to global privacy standards." },
+        { "term": "Inclusive Representation", "detail": "Promoting diversity in research to ensure equitable and effective health solutions for all." },
+        { "term": "Fair Access", "detail": "Championing equal access to data so every community can benefit from precision medicine innovations." },
+        { "term": "Regulatory Compliance", "detail": "Upholding ethical, legal, and institutional guidelines across all research activities." }
+      ]
+    }
+  ],
+  "servicesPage": {
+    "heroTitle": "Services",
+    "missionHeadline": "Partnering for Global Health and Equity. Collaborating with Industry Experts Worldwide to Serve Underserved Populations",
+    "missionDescription": "We partner with leading experts across the globe to offer innovative, high-quality services that support the biopharma and healthcare industries, with a special focus on helping underserved populations and countries.",
+    "summaryCards": [
+      {
+        "icon": "trendingUp",
+        "title": "Precision Medicine",
+        "description": "Enhancing precision medicine research by providing our comprehensive expertise and solutions and by partnering with Industry experts worldwide"
+      },
+      {
+        "icon": "bookmark",
+        "title": "Preclinical and Clinical Services",
+        "description": "World class consultations and collaborations to provide comprehensive preclinical and clinical research services."
+      },
+      {
+        "icon": "dollarSign",
+        "title": "Consulting Services",
+        "description": "Consulting services designed to help organizations navigate the complexities of research, development, and market access."
+      },
+      {
+        "icon": "handshake",
+        "title": "Fund Raising Support",
+        "description": "We support large multicenter research initiatives with expert consultation for grant proposal writing and development services."
+      },
+      {
+        "icon": "flaskConical",
+        "title": "NGS Clinical Assays | Rapid Point-of-Care | Instruments",
+        "description": "Solutions (through partnership) in molecular diagnostics and laboratory services designed to address urgent health care needs."
+      },
+      {
+        "icon": "shield",
+        "title": "Intellectual Property | Technology Transfer | Regulatory Services",
+        "description": "In partnership, we offer end-to-end services to protect innovations, and navigating regulatory processes."
+      }
+    ],
+    "detailedSections": [
+      {
+        "id": "precision-medicine",
+        "title": "Precision Medicine",
+        "paragraphs": [
+          "We have over three decades of extensive experience in a well-funded environment of cutting edge precision medicine research in the context of prostate cancer which included: (1) facility and laboratory development, (2) CAP certified biobanks linked to longitudinally followed patient database meeting highest level of regulatory compliances in the US and (3) integration of a diverse array of expertise under one umbrella including, senior and junior clinical and basic science researchers, postdoctoral fellows, medical residents, medical students, graduate students, bioinformaticians, biostatisticians, patient database developers, biobank managers, research assistants/associates and administrative and regulatory affairs.",
+          "Our joint efforts along with complementary expertise of collaborators focused on enhancing prostate cancer diagnosis, prognosis and treatment through discoveries and translation on biomarkers and therapeutic targets. Given the populations diversity our patient cohorts, we employed research practices for the benefit of all patients. At the 195UniBio, we apply the same principles in offering our consultations/solutions.",
+          "We also partner with leading experts across the globe to offer innovative, high-quality services that support biopharma and healthcare industries, with a special focus on resource limited settings. Our comprehensive services span the entire research and development life cycle, ensuring equitable access to the benefits of medical research and innovation, with a strong focus on addressing the healthcare needs of underserved populations and countries."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "preclinical-clinical",
+        "title": "Preclinical and Clinical Services",
+        "paragraphs": [
+          "We provide world class consultations and collaborations to provide comprehensive preclinical and clinical research services, ensuring the highest quality of precision medicine research."
+        ],
+        "bullets": [
+          { "term": "Preclinical Research", "detail": "Fully integrated precision medicine solutions driven by high quality biospecimens, multi-omics platforms and bioinformatics and AI driven analytics" },
+          { "term": "Clinical Trials", "detail": "Safety and efficacy studies to support treatments. Conducting inclusive trials across diverse populations to ensure better, more effective treatments for all patients." }
+        ]
+      },
+      {
+        "id": "consulting",
+        "title": "Consulting Services",
+        "paragraphs": [
+          "Our consulting services are designed to help organizations navigate the complexities of research, development, and market access, especially in regions where healthcare access is limited:"
+        ],
+        "bullets": [
+          { "term": "Strategic Advice", "detail": "Tailored guidance for healthcare solutions that address the needs of underserved populations and regions." },
+          { "term": "Global Health Insights", "detail": "Expertise in healthcare challenges and opportunities in low-resource settings, helping companies make a real impact." },
+          { "term": "Regulatory & Market Guidance", "detail": "Supporting organizations in navigating regulatory pathways to ensure that innovative treatments and technologies reach underserved communities." }
+        ]
+      },
+      {
+        "id": "fund-raising",
+        "title": "Fund Raising Support",
+        "paragraphs": [
+          "We support large multicenter research initiatives with expert consultation for grant proposal writing and development services, helping secure funding and developing impactful research that addresses the needs of underserved populations:"
+        ],
+        "bullets": [
+          { "term": "Grant Writing", "detail": "Securing funding for projects that aim to improve healthcare by addressing urgent clinically unmet need" },
+          { "term": "Project Development", "detail": "Strategic support for creating research projects addressing the unique challenges of low-resource settings." },
+          { "term": "Manuscript Writing & Reviewing", "detail": "Publishing high-impact patient focused research." }
+        ]
+      },
+      {
+        "id": "ngs-assays",
+        "title": "NGS Clinical Assays | Rapid Point-of-Care | Instruments",
+        "paragraphs": [
+          "Our solutions (through partnership) in molecular diagnostics and laboratory services are designed to address urgent health care needs in urgent clinically unmet areas:"
+        ],
+        "bullets": [
+          { "term": "NGS Clinical Assays", "detail": "High-throughput genomic sequencing to identify diseases and personalized treatments in low-resource settings." },
+          { "term": "Rapid Point-of-Care Solutions", "detail": "Quick, accessible diagnostic tools for immediate testing, improving healthcare accessibility in underserved populations." },
+          { "term": "Antigen-Based Rapid Test Kits", "detail": "Affordable diagnostic kits for immediate results in remote or low-resource areas." },
+          { "term": "NGS Library Prep", "detail": "Efficient library preparation for sequencing, enabling faster diagnostics and research even in resource-constrained environments." }
+        ]
+      },
+      {
+        "id": "ip-regulatory",
+        "title": "Intellectual Property Services | Regulatory Services",
+        "paragraphs": [
+          "In partnership, we offer end-to-end services to protect innovations that will benefit much needed unmet healthcare needs",
+          "Navigating regulatory processes is crucial for ensuring global health solutions, especially for underserved countries. Our regulatory expertise helps bring products to the market where they are needed most:"
+        ],
+        "bullets": [
+          { "term": "Patent Filing and Approvals", "detail": "High-quality patent application submissions for breakthroughs in accessible healthcare solutions. For approval with the patent granting agencies." },
+          { "term": "3D Modeling & Prototyping", "detail": "Creating accessible, cost-effective prototypes for healthcare technologies." },
+          { "term": "IP Services & Technology Transfer", "detail": "Facilitating the transfer of innovations and intellectual property to underserved regions to promote equitable access to critical healthcare solutions." },
+          { "term": "FDA 510(k) Submissions", "detail": "Fast-tracking approvals for medical devices that benefit underserved populations." },
+          { "term": "Global Regulatory Consulting", "detail": "Helping companies navigate the regulatory requirements of both developed and developing countries to ensure equitable access to healthcare innovations." }
+        ]
+      }
+    ],
+    "ctaTitle": "Ready to Work Together?",
+    "ctaDescription": "Contact our team to discuss how our services can support your research goals and healthcare objectives.",
+    "ctaButtonLabel": "Contact Us",
+    "ctaButtonHref": "/contact"
+  },
+  "aboutPage": {
+    "heroTitle": "About Us",
+    "innovationHeadline": "Driving Innovation in Precision Medicine through AI, Bioresources, and Global Collaboration",
+    "description": "At 195Unibio, we are reimagining the future of healthcare by delivering advanced Precision Medicine Research Solutions that integrate AI-driven bioresources, diverse biospecimen data, and global collaboration. Founded by Dr. Shashwat Sharad and Dr. Shiv Srivastava — internationally recognized leaders in cancer biology and translational research — our platform draws on over 30 years of pioneering expertise in prostate cancer research, biomarker discovery, medical diagnostics, and biobank development. Our team has led landmark efforts in facility and laboratory development; establishing CAP-certified biobanks linked to longitudinal patient databases with the highest regulatory compliance in the U.S.; and building multidisciplinary research ecosystems including clinicians, scientists, bioinformaticians, statisticians, regulatory experts, and more. With decades of leadership in the NIH, CDMRP, and the DoD Center of Excellence, our founders have developed scalable precision medicine programs that bridge biospecimen science, AI-powered analytics, and next-generation diagnostics and devices. We partner with biopharma companies, research institutions, and healthcare providers to build an inclusive, global ecosystem that accelerates discovery and ensures equitable healthcare outcomes.",
+    "missionTitle": "Mission",
+    "missionText": "At 195Unibio, our mission is to enhance precision medicine research by delivering comprehensive, end-to-end solutions and to bridge the gap between cutting-edge scientific research and real-world impact in education, clinical practice, and personalized healthcare.",
+    "ctaHeadline": "Join Us in Transforming Healthcare with AI-Driven Precision Medicine",
+    "ctaText": "Together, we can harness the power of artificial intelligence, biological data, and clinical insight to create more inclusive, effective healthcare solutions. Let's build a future where every community has access to the benefits of advanced research, personalized care, and life-saving innovation.",
+    "teamTitle": "Our Team",
+    "team": [
+      {
+        "name": "Dr. Shashwat Sharad",
+        "title": "Co-Founder and COO",
+        "photo": "https://framerusercontent.com/images/1ouGV40kKpQT7FsVG4iBD7dijbA.jpeg?scale-down-to=1024",
+        "linkedin": "https://www.linkedin.com/in/shashwat-sharad-b799349/"
+      },
+      {
+        "name": "Dr. Shiv Srivastava",
+        "title": "Co-Founder and CEO",
+        "photo": "https://framerusercontent.com/images/IAHVvAG9DycTdgDTXzlj30Jqhic.jpeg?scale-down-to=1024",
+        "linkedin": ""
+      },
+      {
+        "name": "Sushant B.",
+        "title": "Technical Head",
+        "photo": "https://framerusercontent.com/images/my6gvfZnL0KPT7U0gp4lGK9Gzg.jpeg?scale-down-to=1024",
+        "linkedin": "https://www.linkedin.com/in/sushant-burkule/"
+      }
+    ]
+  },
+  "contactPage": {
+    "heroTitle": "Contact",
+    "howToReachTitle": "How to reach us",
+    "linkedinLabel": "LinkedIn",
+    "linkedinUrl": "https://www.linkedin.com/company/195unibio/?lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BrZ0hnpp4QIOO9QqIBkM4kw%3D%3D",
+    "formTitle": "Send us a message",
+    "formNameLabel": "Name",
+    "formNamePlaceholder": "Your name",
+    "formEmailLabel": "Email",
+    "formEmailPlaceholder": "your@email.com",
+    "formMessageLabel": "Message",
+    "formMessagePlaceholder": "Your message...",
+    "formButtonLabel": "Send Message",
+    "formSuccessTitle": "Message Sent",
+    "formSuccessText": "Thank you for reaching out. We will get back to you soon."
+  },
+  "registerBiobankPage": {
+    "heroTitle": "Register Your BioBank",
+    "heroSubtitle": "Join our global network of biobanks and gain access to collaborative research opportunities, quality assurance resources, and AI-powered biospecimen management tools.",
+    "formTitle": "BioBank Registration Form",
+    "formSubtitle": "Complete this form to register your biobank with the 195 UniBio network. Our team will review your application and contact you within 3-5 business days.",
+    "benefits": [
+      { "title": "Network Access", "description": "Connect with over 100 biobanks and research institutions worldwide." },
+      { "title": "Quality Standards", "description": "Access our US CAP-aligned quality assurance frameworks and protocols." },
+      { "title": "AI Integration", "description": "Leverage AI tools for biospecimen cataloging, tracking, and analytics." },
+      { "title": "Research Collaboration", "description": "Participate in multi-center studies and collaborative research programs." }
+    ],
+    "biobankTypes": ["Hospital-based BioBank", "Research Institution BioBank", "Population-based BioBank", "Disease-specific BioBank", "Cord Blood Bank", "Tissue Bank", "DNA/Genetic Bank", "Other"]
+  },
+  "registerNetworkPage": {
+    "heroTitle": "Register Your Network",
+    "heroSubtitle": "Become part of the 195 UniBio global research network and collaborate with leading institutions in precision medicine, AI-driven biobank science, and healthcare innovation.",
+    "formTitle": "Network Registration Form",
+    "formSubtitle": "Complete this form to register your network or institution with 195 UniBio. We'll review your application and reach out to discuss collaboration opportunities.",
+    "benefits": [
+      { "title": "Global Reach", "description": "Connect with researchers and institutions across 195 countries." },
+      { "title": "Shared Resources", "description": "Access biospecimen databases, analytical tools, and research platforms." },
+      { "title": "Training Programs", "description": "Enroll your team in our precision medicine education and training programs." },
+      { "title": "Co-authorship", "description": "Collaborate on high-impact publications and multi-center studies." }
+    ],
+    "networkTypes": ["Academic/Research Institution", "Hospital / Health System", "Biotech / Pharma Company", "Government Health Agency", "Non-Governmental Organization", "Patient Advocacy Group", "Diagnostic Laboratory", "Other"],
+    "researchAreas": ["Cancer Research", "Liver Diseases", "Infectious Diseases", "Rare Diseases", "Genomics / Precision Medicine", "AI in Healthcare", "Biobanking", "Population Health", "Other"]
+  }
+}

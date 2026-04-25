@@ -5,14 +5,6 @@
       { "label": "Home", "href": "/" },
       { "label": "Research & Education", "href": "/research" },
       { "label": "Services", "href": "/services" },
-      { 
-        "label": "Register", 
-        "dropdown": true,
-        "sublinks": [
-          { "label": "Register Network", "href": "/register-network" },
-          { "label": "Register BioBank", "href": "/register-biobank" }
-        ]
-      },
       { "label": "About Us", "href": "/about" },
       { "label": "Contact Us", "href": "/contact" }
     ]
@@ -129,7 +121,7 @@
     ]
   },
   "footer": {
-    "logoUrl": "https://framerusercontent.com/images/7tfbvFBMVHg5TdQ5laExfNn7YI.png",
+    "logoUrl": "/Assets/logo.png",
     "companyLinks": [
       { "label": "Home", "href": "/" },
       { "label": "About Us", "href": "/about" },

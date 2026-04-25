@@ -51,10 +51,10 @@
 }
 
 :root {
-  --background: 0 0% 4%;
+  --background: 0 0% 15%;
   --foreground: 0 0% 100%;
   --border: 0 0% 20%;
-  --card: 0 0% 8%;
+  --card: 0 0% 15%;
   --card-foreground: 0 0% 100%;
   --card-border: 0 0% 20%;
   --popover: 0 0% 8%;

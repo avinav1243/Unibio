@@ -9,8 +9,6 @@ import ResearchSubPage from "@/pages/ResearchSubPage";
 import ServicesPage from "@/pages/ServicesPage";
 import AboutPage from "@/pages/AboutPage";
 import ContactPage from "@/pages/ContactPage";
-import RegisterBiobankPage from "@/pages/RegisterBiobankPage";
-import RegisterNetworkPage from "@/pages/RegisterNetworkPage";
 
 const queryClient = new QueryClient();
 
@@ -23,8 +21,6 @@ function Router() {
       <Route path="/services" component={ServicesPage} />
       <Route path="/about" component={AboutPage} />
       <Route path="/contact" component={ContactPage} />
-      <Route path="/register-biobank" component={RegisterBiobankPage} />
-      <Route path="/register-network" component={RegisterNetworkPage} />
       <Route component={NotFound} />
     </Switch>
   );
